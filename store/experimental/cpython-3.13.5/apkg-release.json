@@ -1,0 +1,18 @@
+{
+  "schema": "mlptr-apkg-conversion-v1",
+  "sourceBundleSha256": "cb2641612509cd7a5f736be39da704495295f36edcf1c3d7f891d7d90a7d6c10",
+  "artifact": {
+    "name": "python.apkg",
+    "bytes": 40222358,
+    "sha256": "bdc80a8a2e35d654fd7ecda3d6673e6072b20da472693cc749fd74fd08fa09a5",
+    "files": 714
+  },
+  "entry": "bin/python",
+  "id": "python",
+  "version": "3.13.5",
+  "launcherSha256": "13544ecc10df0c16839f958f921c96ebff83994fe069b94fefcc3b85f7bc9be1",
+  "converterSource": "a8f91e20b03f1cab7545bf6789fd180dad2484bf",
+  "runtimeSourceBranch": "solar/store-large",
+  "catalogTrust": "APKG SHA256 pinned in Achernar native Software Center build, original MLPTR release signature remains unchanged",
+  "installMode": "local archive native file-backed streaming"
+}

@@ -1,0 +1,161 @@
+{
+  "architecture": "linux-amd64",
+  "artifact": {
+    "name": "cpython-3.13.5-mlptr.tar.zst",
+    "sha256": "cb2641612509cd7a5f736be39da704495295f36edcf1c3d7f891d7d90a7d6c10",
+    "size": 13959818
+  },
+  "chunks": [
+    {
+      "file": "part-000",
+      "sha256": "263682f63ad11f5e2b75d5f7c4ff48782b84aa62e61fcfd20cb6f7b88ec7c015",
+      "size": 524288
+    },
+    {
+      "file": "part-001",
+      "sha256": "1194d7bb6816d0649fb5f95608798db97bf5fa4bdca34197283289a39d5c4be9",
+      "size": 524288
+    },
+    {
+      "file": "part-002",
+      "sha256": "06b50547766fdc398c6027759a8c090291be0806ce59d804d33b33b39e407422",
+      "size": 524288
+    },
+    {
+      "file": "part-003",
+      "sha256": "d8d279e07a8c45c3ccf39acb7de0c40fb42cef1e5957e5bb29576177be14df39",
+      "size": 524288
+    },
+    {
+      "file": "part-004",
+      "sha256": "3ee94fd11acf43735350a378ea8fa849294602ad1736f244cc8ba4e88572d6d7",
+      "size": 524288
+    },
+    {
+      "file": "part-005",
+      "sha256": "31f9081bf07e739cd1cbcb7abaddf6ffb677af3af54b942f60cdca4b7a10c9c5",
+      "size": 524288
+    },
+    {
+      "file": "part-006",
+      "sha256": "1e2e68b96258ffa92f398ee7dd2f5dc14404568ff331fa4aa2ea2eb7203538cf",
+      "size": 524288
+    },
+    {
+      "file": "part-007",
+      "sha256": "286511e986ff2f4e7407158bf865dda2210b27b637de4d19b71c5228aa33e79b",
+      "size": 524288
+    },
+    {
+      "file": "part-008",
+      "sha256": "7d5bfc62e9eda07a9d3f22e42c58a2f66c4b315a2c418b454426c323508b1629",
+      "size": 524288
+    },
+    {
+      "file": "part-009",
+      "sha256": "f0881ab2a0d93b6b21f8cd7ca7b6073a90d003e47f36727eb88601f0bd4ffed5",
+      "size": 524288
+    },
+    {
+      "file": "part-010",
+      "sha256": "c68db32eb7984867f521acd6d38602b360b9b7a17ff8bc0b910d229f15a9c9d2",
+      "size": 524288
+    },
+    {
+      "file": "part-011",
+      "sha256": "963e573f2a186bb5be3c7c7af2e72994b96156da768ace30ddd95d806f23e5f8",
+      "size": 524288
+    },
+    {
+      "file": "part-012",
+      "sha256": "0d9e3e4b70dbc9a07de3aa7392c71c023faa08d5ab1a2253c4f4b481aaa4ea13",
+      "size": 524288
+    },
+    {
+      "file": "part-013",
+      "sha256": "7efc95c93cd017c5a8393007d70a5370ed2779081d6df555a8a60e58c0ee5d8d",
+      "size": 524288
+    },
+    {
+      "file": "part-014",
+      "sha256": "62288d038a9c7aac7a0beecc9e35fa4187e228f6cb50102be8600400a81f7ae3",
+      "size": 524288
+    },
+    {
+      "file": "part-015",
+      "sha256": "0d21bdd2282135abfe5cf3d06d8d9416d184af2111d01859712d728c8f76fdd1",
+      "size": 524288
+    },
+    {
+      "file": "part-016",
+      "sha256": "79f43a80353ab55715c63c5aeb1ca0473ea8e0a8db20e60b66f523ec54cf1c0e",
+      "size": 524288
+    },
+    {
+      "file": "part-017",
+      "sha256": "46744d2cc68f76dea755405f5ffbedf03d79fcb1d16bb91ee415dcc541229f63",
+      "size": 524288
+    },
+    {
+      "file": "part-018",
+      "sha256": "3a7b7c2d39067d6643c079bfa57c943d906bb16c8ce0535bed9a45119285b953",
+      "size": 524288
+    },
+    {
+      "file": "part-019",
+      "sha256": "d065247c5da83af391db396cf3ef9a0d0b84adb8c9c97d229f54427a2c713032",
+      "size": 524288
+    },
+    {
+      "file": "part-020",
+      "sha256": "b85fb8aaaacaba6395db79b48dce7fe61f8e4579cfd0227746d36bae04d13596",
+      "size": 524288
+    },
+    {
+      "file": "part-021",
+      "sha256": "3caf334039a2c6acca19b2a5383047227a704fd5fad23d3d1680be09434e8aa4",
+      "size": 524288
+    },
+    {
+      "file": "part-022",
+      "sha256": "ac6dbb3c846e91560d52908d6a20d5cf4c4ea00aaaef7d862a92110de48baf94",
+      "size": 524288
+    },
+    {
+      "file": "part-023",
+      "sha256": "798723a8d7cc8f85534e114bca032a8b300f3f8d40c73a84148aa7fbcb66e08b",
+      "size": 524288
+    },
+    {
+      "file": "part-024",
+      "sha256": "ca9e2fd077e807774372472ff8c6a39f29e2404e29e39900ba025c9a1219fb39",
+      "size": 524288
+    },
+    {
+      "file": "part-025",
+      "sha256": "404a22c2bbde91dde3ff38eeabbfcadefb402d129b7813d1e4f2087640407915",
+      "size": 524288
+    },
+    {
+      "file": "part-026",
+      "sha256": "9bd24bd00ea2e52c6b7625c85d0246175e1f42007af4ecca9e167b973e32448d",
+      "size": 328330
+    }
+  ],
+  "guiStore": false,
+  "installMode": "offline disposable ACHFS003 scratch image only",
+  "name": "python",
+  "packageLockSha256": "3cbf895a1b9176c913239b149d64e6f3ca4744386a9f20bb0c20ea9f2ad294af",
+  "packageRecipeSha256": "9ee4543d9cc9fb75ccf7049fce6fb63bdf0c3ceb1592d5b29964cd670a47e789",
+  "payload": {
+    "bytes": 38208102,
+    "files": 688,
+    "localStaticLibffiSha256": "3377c374f34a0f49747e61a887cdd1ff9cf74c25b1388b75423090f6759d8455",
+    "stockExecutableSha256": "889c603f0d17cb54060951bcf4c4f9b8c9ebd9e52b392c70209bbb9755d797d9"
+  },
+  "qualifiedIsoSha256": "4f1615d9200c39dcf9573b381e1a8214871e472509f1900ccd54953441e7aaa9",
+  "requiredAchernarSource": "3daf00451a777ee04f0e0cc362697e3bf1788b0c",
+  "schema": "mlptr-large-linux-bundle-v1",
+  "status": "experimental-offline",
+  "version": "3.13.5-2+deb13u5"
+}

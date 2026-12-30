@@ -1,0 +1,26 @@
+{
+  "architecture": "linux-amd64",
+  "artifact": {
+    "name": "qbittorrent-5.1.0-mlptr.tar.zst",
+    "sha256": "402e6289ca4ebbd33791dac0207d596f46f56ec484ea7374d04919b5aa5f0061",
+    "size": 64286194
+  },
+  "guiStore": false,
+  "installMode": "offline disposable ACHFS003 scratch image only",
+  "name": "qbittorrent",
+  "originalFixtureSha256": "629c50f09a735625c21936c66ca31d55aacf94b1cbb47d625721d991902cd759",
+  "payload": {
+    "bytes": 138965432,
+    "files": 720,
+    "stockExecutableSha256": "649ce51c0ea899f6166ae042063df7d8c653b7675a9f4518ffe889cf665d0ae2"
+  },
+  "priorTransferReceipt": "c19deba0181ab2dbb27589487e68eaf792f890d8",
+  "publicTorrentQualified": false,
+  "qualifiedIsoSha256": "a5900677a31efc109664d266bce31cfe2c100a0206bbc2a31d1045b4c42098f4",
+  "requiredAchernarSource": "f5152ff",
+  "schema": "mlptr-large-linux-bundle-v1",
+  "sourceRepository": "unknownhyphen/aeternus",
+  "status": "experimental-offline",
+  "storage": "POSIX",
+  "version": "5.1.0-2"
+}

@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": "402e6289ca4ebbd33791dac0207d596f46f56ec484ea7374d04919b5aa5f0061",
+  "payload_files": 720,
+  "verified_bytes": 138965432,
+  "remount_verified": true,
+  "wrong_digest_refused": true,
+  "existing_disk_refused": true,
+  "seed_fixtures_excluded": true,
+  "remote_release_signature_verified": true,
+  "cold_gui": {
+    "actual_stock_qbittorrent_version": "5.1.0",
+    "guest_iso_sha256": "a5900677a31efc109664d266bce31cfe2c100a0206bbc2a31d1045b4c42098f4",
+    "main_window": true,
+    "screenshot_sha256": "8d70dbd116d53ea5dbf24eb667eaf095e97ec94e6b6758444b4d4be9bd042e79",
+    "serial_sha256": "3c79daf05423c488caf38ef6baa878febe742b65f2984d9444bb1c7b71c3ec96",
+    "posix_setting_persisted": true,
+    "process_exit": 0,
+    "seed_count": 0,
+    "public_transfer_tested": false
+  },
+  "native_store_supported": false
+}

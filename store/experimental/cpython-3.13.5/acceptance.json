@@ -1,0 +1,26 @@
+{
+  "result": "passed",
+  "isoSha256": "4f1615d9200c39dcf9573b381e1a8214871e472509f1900ccd54953441e7aaa9",
+  "artifactSha256": "cb2641612509cd7a5f736be39da704495295f36edcf1c3d7f891d7d90a7d6c10",
+  "guestExitCode": 0,
+  "checks": [
+    "math",
+    "zlib roundtrip",
+    "25 static ctypes callbacks",
+    "no W+X regions",
+    "sqlite in-memory",
+    "hashlib",
+    "ssl runtime import",
+    "zoneinfo America/Manaus",
+    "JSON write and remount byte verification"
+  ],
+  "screenshotSha256": "008d246ecec536f46686494c189974bbc5fec8f7d98bdb0160fb6905b630166b",
+  "dataSha256": "6f9d91fe94a613f97ccb164ba3ebcedf1140c5f83265c0a38f2abbc1ade54e08",
+  "limitations": [
+    "no public networking test",
+    "no physical hardware",
+    "no pip",
+    "no graphical Store installation"
+  ],
+  "interactivePrompt": "visible CPython prompt; missing terminfo warning; typed evaluation and EOF exit timed out, not qualified"
+}
