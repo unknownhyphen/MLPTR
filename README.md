@@ -9,7 +9,7 @@ Achernar's application package repository. This is a public distribution catalog
 - [CPython 3.13.5](store/experimental/cpython-3.13.5/README.md): verified offline Linux runtime in 27 binary parts, with a reproducible 40,222,358-byte APKG conversion for Achernar's large-package Software Center.
 - [qBittorrent 5.1.0](store/experimental/qbittorrent-5.1.0/README.md): experimental package recipe and authenticated manifest; the separate large runtime binary is not present here.
 
-- [Ladybird 2026.53.1](store/experimental/ladybird-2026.53.1/README.md): experimental, reproducible upstream APKG recipe; host-verified, native menu/GUI qualification pending.
+- [Ladybird 2026.53.1](store/experimental/ladybird-2026.53.1/README.md): experimental, reproducible upstream APKG recipe; native install and cold Applications launch verified; GUI compatibility and binary publication pending.
 
 ## Trust and installation
 
